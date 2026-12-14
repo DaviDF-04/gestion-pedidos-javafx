@@ -10,10 +10,15 @@ import java.io.IOException;
 public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("hello-view.fxml"));
-        Scene scene = new Scene(fxmlLoader.load(), 320, 240);
-        stage.setTitle("Hello!");
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("principal-view.fxml"));
+        Scene scene = new Scene(fxmlLoader.load(), 820, 550);
+        stage.setTitle("Sistema de Gestión de Pedidos - DSY1102");
         stage.setScene(scene);
         stage.show();
     }
+
+    public static void main(String[] args) {
+        launch();
+    }
 }
+
