@@ -92,7 +92,7 @@ public class PrincipalController {
     private void actualizarTotalRecaudado() {
         int total = 0;
         for (Pedido p : listaPedidos) {
-            total += p.calcularTotal(); // Polimorfismo sobre colección List<Pedido>
+            total += p.calcularTotal();
         }
         lblTotalRecaudado.setText("$" + total);
     }
